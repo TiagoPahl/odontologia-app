@@ -22,9 +22,9 @@ function nomeFace(face) {
 function corEstado(estado) {
   switch (estado) {
     case "problema":
-      return "border-red-500 bg-red-50"
-    case "restaurado":
       return "border-blue-500 bg-blue-50"
+    case "restaurado":
+      return "border-red-500 bg-red-50"
     case "ausente":
       return "border-gray-500 bg-gray-100"
     default:

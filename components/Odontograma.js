@@ -17,9 +17,9 @@ const decInfEsquerda = [71, 72, 73, 74, 75]
 function corFace(valor) {
   switch (valor) {
     case "problema":
-      return "#ef4444"
-    case "restaurado":
       return "#3b82f6"
+    case "restaurado":
+      return "#ef4444"
     case "ausente":
       return "#9ca3af"
     default:
@@ -177,11 +177,11 @@ export default function Odontograma({ pacienteId, onRegistroSalvo, triggerNovoRe
             <span>Normal</span>
           </div>
           <div className="flex items-center gap-2">
-            <div className="w-4 h-4 border bg-red-500" />
+            <div className="w-4 h-4 border bg-blue-500" />
             <span>Necesita tratamiento</span>
           </div>
           <div className="flex items-center gap-2">
-            <div className="w-4 h-4 border bg-blue-500" />
+            <div className="w-4 h-4 border bg-red-500" />
             <span>Tratamiento realizado</span>
           </div>
           <div className="flex items-center gap-2">
